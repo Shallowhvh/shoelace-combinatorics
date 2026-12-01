@@ -1,0 +1,9 @@
+# Initial project comparison through n=10. The expanded table is b079410.txt.
+3 2
+4 7
+5 54
+6 308
+7 2890
+8 25764
+9 278414
+10 3340384
