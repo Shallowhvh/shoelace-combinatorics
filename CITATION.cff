@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you cite this research, please cite the repository and identify the relevant sequence.
+title: Shoelace Combinatorics
+type: software
+authors:
+  - name: Shallowhvh
+repository-code: https://github.com/Shallowhvh/shoelace-combinatorics
+date-released: 2026-12-01
+keywords:
+  - enumerative combinatorics
+  - shoelace arrangements
+  - A078602
+  - A079410
